@@ -1,0 +1,191 @@
+{
+  "version": 1,
+  "date": "2026-12-08",
+  "checks": [
+    {
+      "projectId": "personal-website",
+      "domain": "imreboersma.nl",
+      "checkedAt": "2026-12-08T15:53:37.816Z",
+      "speed": {
+        "level": "not-checked",
+        "score": null,
+        "field": null,
+        "report": "https://pagespeed.web.dev/analysis?url=https://imreboersma.nl/&form_factor=mobile",
+        "note": "no key"
+      },
+      "accessibility": {
+        "level": "not-checked",
+        "score": null,
+        "failed": null,
+        "report": "https://pagespeed.web.dev/analysis?url=https://imreboersma.nl/&form_factor=mobile",
+        "note": "no key"
+      },
+      "links": {
+        "level": "poor",
+        "pages": 2,
+        "broken": [
+          {
+            "url": "https://cjw-brummen.nl/",
+            "page": "https://imreboersma.nl/",
+            "status": "error"
+          }
+        ],
+        "blocked": 1
+      },
+      "headers": {
+        "level": "warn",
+        "present": [
+          "strict-transport-security",
+          "x-content-type-options",
+          "referrer-policy"
+        ],
+        "missing": [
+          "content-security-policy"
+        ],
+        "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=imreboersma.nl"
+      }
+    },
+    {
+      "projectId": "scales-exercises",
+      "domain": "scales-imreboersma.web.app",
+      "checkedAt": "2026-12-08T15:53:38.864Z",
+      "speed": {
+        "level": "not-checked",
+        "score": null,
+        "field": null,
+        "report": "https://pagespeed.web.dev/analysis?url=https://scales-imreboersma.web.app/&form_factor=mobile",
+        "note": "no key"
+      },
+      "accessibility": {
+        "level": "not-checked",
+        "score": null,
+        "failed": null,
+        "report": "https://pagespeed.web.dev/analysis?url=https://scales-imreboersma.web.app/&form_factor=mobile",
+        "note": "no key"
+      },
+      "links": {
+        "level": "good",
+        "pages": 1,
+        "broken": [],
+        "blocked": 0
+      },
+      "headers": {
+        "level": "good",
+        "present": [
+          "strict-transport-security",
+          "content-security-policy",
+          "x-content-type-options",
+          "referrer-policy"
+        ],
+        "missing": [],
+        "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=scales-imreboersma.web.app"
+      }
+    },
+    {
+      "projectId": "pretband",
+      "domain": "pretband.nl",
+      "checkedAt": "2026-12-08T15:53:39.951Z",
+      "speed": {
+        "level": "not-checked",
+        "score": null,
+        "field": null,
+        "report": "https://pagespeed.web.dev/analysis?url=https://pretband.nl/&form_factor=mobile",
+        "note": "no key"
+      },
+      "accessibility": {
+        "level": "not-checked",
+        "score": null,
+        "failed": null,
+        "report": "https://pagespeed.web.dev/analysis?url=https://pretband.nl/&form_factor=mobile",
+        "note": "no key"
+      },
+      "links": {
+        "level": "good",
+        "pages": 1,
+        "broken": [],
+        "blocked": 0
+      },
+      "headers": {
+        "level": "warn",
+        "present": [
+          "strict-transport-security"
+        ],
+        "missing": [
+          "content-security-policy",
+          "x-content-type-options",
+          "referrer-policy"
+        ],
+        "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=pretband.nl"
+      }
+    },
+    {
+      "projectId": "hob-nl",
+      "domain": "harmonieorkestbrummen.nl",
+      "checkedAt": "2026-12-08T15:53:52.403Z",
+      "speed": {
+        "level": "not-checked",
+        "score": null,
+        "field": null,
+        "report": "https://pagespeed.web.dev/analysis?url=https://harmonieorkestbrummen.nl/&form_factor=mobile",
+        "note": "no key"
+      },
+      "accessibility": {
+        "level": "not-checked",
+        "score": null,
+        "failed": null,
+        "report": "https://pagespeed.web.dev/analysis?url=https://harmonieorkestbrummen.nl/&form_factor=mobile",
+        "note": "no key"
+      },
+      "links": {
+        "level": "good",
+        "pages": 12,
+        "broken": [],
+        "blocked": 0
+      },
+      "headers": {
+        "level": "poor",
+        "present": [],
+        "missing": [
+          "strict-transport-security",
+          "content-security-policy",
+          "x-content-type-options",
+          "referrer-policy"
+        ],
+        "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=harmonieorkestbrummen.nl"
+      }
+    },
+    {
+      "projectId": "cjw-theme",
+      "domain": "cjw-brummen.nl",
+      "checkedAt": "2026-12-08T15:54:27.424Z",
+      "speed": {
+        "level": "not-checked",
+        "score": null,
+        "field": null,
+        "report": "https://pagespeed.web.dev/analysis?url=https://cjw-brummen.nl/&form_factor=mobile",
+        "note": "site down"
+      },
+      "accessibility": {
+        "level": "not-checked",
+        "score": null,
+        "failed": null,
+        "report": "https://pagespeed.web.dev/analysis?url=https://cjw-brummen.nl/&form_factor=mobile",
+        "note": "site down"
+      },
+      "links": {
+        "level": "not-checked",
+        "pages": 0,
+        "broken": [],
+        "blocked": 0,
+        "note": "site down"
+      },
+      "headers": {
+        "level": "not-checked",
+        "present": [],
+        "missing": [],
+        "report": "https://developer.mozilla.org/en-US/observatory/analyze?host=cjw-brummen.nl",
+        "note": "site down"
+      }
+    }
+  ]
+}
