@@ -5,7 +5,7 @@
     {
       "projectId": "personal-website",
       "domain": "imreboersma.nl",
-      "checkedAt": "2026-12-16T00:42:34.203Z",
+      "checkedAt": "2026-12-16T15:36:59.772Z",
       "speed": {
         "level": "not-checked",
         "score": null,
@@ -42,7 +42,7 @@
     {
       "projectId": "scales-exercises",
       "domain": "scales-imreboersma.web.app",
-      "checkedAt": "2026-12-16T00:42:35.262Z",
+      "checkedAt": "2026-12-16T15:37:00.817Z",
       "speed": {
         "level": "not-checked",
         "score": null,
@@ -78,7 +78,7 @@
     {
       "projectId": "pretband",
       "domain": "pretband.nl",
-      "checkedAt": "2026-12-16T00:42:36.341Z",
+      "checkedAt": "2026-12-16T15:37:02.364Z",
       "speed": {
         "level": "not-checked",
         "score": null,
@@ -115,7 +115,7 @@
     {
       "projectId": "hob-nl",
       "domain": "harmonieorkestbrummen.nl",
-      "checkedAt": "2026-12-16T00:42:49.733Z",
+      "checkedAt": "2026-12-16T15:37:16.054Z",
       "speed": {
         "level": "not-checked",
         "score": null,
@@ -151,7 +151,7 @@
     {
       "projectId": "cjw-theme",
       "domain": "cjw-brummen.nl",
-      "checkedAt": "2026-12-16T00:43:13.356Z",
+      "checkedAt": "2026-12-16T15:38:01.477Z",
       "speed": {
         "level": "not-checked",
         "score": null,
@@ -171,12 +171,17 @@
         "pages": 8,
         "broken": [
           {
+            "url": "https://www.tenbroekbrummen.nl/",
+            "page": "https://cjw-brummen.nl/",
+            "status": "error"
+          },
+          {
             "url": "https://www.twitter.com/cjwbrummen",
             "page": "https://cjw-brummen.nl/",
             "status": 404
           }
         ],
-        "blocked": 3
+        "blocked": 2
       },
       "headers": {
         "level": "warn",
