@@ -326,13 +326,7 @@ export type RepoResult =
   | { kind: "failed"; reason: string };
 
 export type CampaignState =
-  | "merged"
-  | "open"
-  | "failed-ci"
-  | "closed"
-  | "not-needed"
-  | "to-do"
-  | "not-available";
+  "merged" | "open" | "failed-ci" | "closed" | "not-needed" | "to-do" | "not-available";
 
 export interface CampaignSummary {
   id: string;

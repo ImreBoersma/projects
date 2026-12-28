@@ -9,13 +9,7 @@ export interface PrInfo {
 }
 
 export type RepoAction =
-  | "open"
-  | "update"
-  | "reopen"
-  | "not-needed"
-  | "merged"
-  | "closed"
-  | "failed";
+  "open" | "update" | "reopen" | "not-needed" | "merged" | "closed" | "failed";
 
 export function planRepo(apply: ApplyResult, pr: PrInfo | null, reopen: boolean): RepoAction {
   if (apply.kind === "failed") return "failed";
