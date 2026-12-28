@@ -136,7 +136,9 @@ describe("renderPage", () => {
     expect(html).toMatch(
       /<p id="stale" hidden[^>]*>Warning: this data is more than 3 hours old.<\/p>/,
     );
-    expect(html).toContain(String(3 * 60 * 60 * 1000));
+    // Compare the number: the minifier of Bun 1.5 writes 10800000 as 108e5.
+    const limit = html.match(/Date\.parse\("[^"]+"\)>(\w+)\)/)?.[1];
+    expect(Number(limit)).toBe(3 * 60 * 60 * 1000);
   });
 
   test("privacy: no text from private repos reaches the page", () => {
