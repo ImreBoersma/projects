@@ -34,7 +34,7 @@ projects:
   - id: reperatie-formulier
     name: Reperatie-Formulier
     repo: ImreBoersma/Reperatie-Formulier
-    status: active
+    status: archived
     stack: Vite, React
     host:
     domain:
